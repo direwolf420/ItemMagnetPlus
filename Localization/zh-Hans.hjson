@@ -46,8 +46,8 @@ Mods: {
 				}
 
 				ManaStars: {
-					Label: "[i:Star] 魔力力星星"
-					Tooltip: 磁铁是否应该吸取魔力星星
+					Label: "[i:Star] 魔力星"
+					Tooltip: 磁铁是否应该吸取魔力星
 				}
 
 				Coins: {
@@ -81,8 +81,8 @@ Mods: {
 				}
 
 				Held: {
-					Label: 物品栏模式
-					Tooltip: 磁铁是否仅在物品栏时才起作用（而不是在背包中）
+					Label: 手持
+					Tooltip: 磁铁是否仅在手持时才起作用（而不是放在背包中）
 				}
 
 				OnEnter: {
